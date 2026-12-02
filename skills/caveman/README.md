@@ -1,5 +1,7 @@
 # caveman
 
+> **Modifications by Transformaiton.com (2026).** An English meaning was added under the Classical Chinese example below. The example itself is unchanged, because that is what `/megacave` emits. Transformaiton.com is not affiliated with or endorsed by the original Caveman authors.
+
 Talk like smart caveman. Same brain, fewer tokens.
 
 ## What it does
@@ -58,8 +60,10 @@ caveman:
 ultracave:
 > Inline object prop, new ref, re-render. `useMemo`.
 
-megacave:
+megacave (Classical Chinese, the mode's real wording):
 > 每繪新生對象參照，故重繪；以 `useMemo` 包之則免。
+
+English meaning: a new object reference is created on each render, so the component re-renders. Wrap it in `useMemo` and that stops.
 
 ## See also
 
