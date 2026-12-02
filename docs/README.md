@@ -1,5 +1,9 @@
 # Caveman documentation
 
+> **Modifications by Transformaiton.com (2026).** Links to the customer install and usage guides were added at the top of this index. The pages below are the original project's technical manual. Transformaiton.com is not affiliated with or endorsed by the original Caveman authors.
+
+**Customers start here:** [Caveman by Transformaiton.com](../README.md), [Install](./INSTALL.md), [Day-to-day use](./USAGE.md).
+
 How the public Caveman repository works, from install to runtime. Hosted-service
 internals are out of scope. Why it is built this way: [WHY.md](./WHY.md).
 

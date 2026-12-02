@@ -51,3 +51,29 @@ This product includes third-party software:
 Full license texts: engine/pixel/NOTICE, engine/pixel/assets/SPLEEN_LICENSE.txt,
 engine/pixel/assets/UNIFONT_LICENSE.txt, browse/NOTICE, packages/cli/NOTICE, and
 extension/fonts/GEIST_LICENSE.txt.
+
+Modifications by Transformaiton.com
+Copyright 2026 Transformaiton.com
+
+This is Transformaiton.com's public copy of Caveman
+(https://github.com/juliusbrussee/caveman), shared with small-business
+customers. Transformaiton.com is not affiliated with or endorsed by Julius
+Brussee or the original Caveman authors. "Caveman" and the rock logo remain
+trademarks of Julius Brussee.
+
+The program behavior is unchanged. Transformaiton.com changed customer-facing
+documentation and marked those files:
+
+- README.md was rewritten as a customer guide.
+- docs/INSTALL.md and docs/USAGE.md were added.
+- docs/README.md gained links to those guides.
+- skills/caveman/README.md and skills/megacave/README.md gained an English
+  meaning under the Classical Chinese example. The example text is unchanged.
+  dist/caveman.skill was rebuilt so the packaged skill matches
+  skills/caveman/.
+- docs/assets/sample-log-compress.png and docs/assets/sample-csv-compress.png
+  were added. They are screenshots of caveman-engine compress, built from this
+  checkout, on engine/evals/fixtures/build.log and
+  engine/evals/fixtures/customer_revenue.csv.
+
+Those documentation changes are released under the Apache License, Version 2.0.
